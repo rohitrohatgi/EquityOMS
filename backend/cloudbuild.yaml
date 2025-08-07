@@ -1,0 +1,8 @@
+steps:
+  - name: 'maven:3.9.6-eclipse-temurin-17'
+    entrypoint: 'mvn'
+    args: ['clean', 'package', '-DskipTests']
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['build', '-t', 'gcr.io/ctrl-ai-disrupt-1-d043/equityoms-backend', '.']
+images:
+  - 'gcr.io/ctrl-ai-disrupt-1-d043/equityoms-backend'

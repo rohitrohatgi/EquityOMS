@@ -1,0 +1,4 @@
+com\equityoms\controller\OrderController.class
+com\equityoms\repository\OrderRepository.class
+com\equityoms\model\Order.class
+com\equityoms\EquityOmsApplication.class
